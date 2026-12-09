@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "deck-start",
+    "title": "Give your words a new shape.",
+    "summary": "A short presentation on content that can travel.",
+    "content": "## Speaker context\n\nOpen with the idea that the authoring experience and the reading experience can evolve independently.\n\nThis presentation is original sample content, authored as a collection of Whiz posts.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-deck"],
+    "metadata": {
+      "starter": "deck",
+      "kind": "slide",
+      "order": 1,
+      "layout": "opening",
+      "points": ["Markdown", "Metadata", "A frontend of your own"],
+      "note": "Open with the idea that the authoring experience and the reading experience can evolve independently."
+    }
+  },
+  {
+    "slug": "deck-boundary",
+    "title": "Draw the content boundary.",
+    "summary": "Keep the durable parts separate from the way they are displayed.",
+    "content": "## Speaker context\n\nUse a glossary and a recipe as examples of the same small storage model producing different experiences.\n\nThis presentation is original sample content, authored as a collection of Whiz posts.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-deck"],
+    "metadata": {
+      "starter": "deck",
+      "kind": "slide",
+      "order": 2,
+      "layout": "split",
+      "points": [
+        "Words and relationships belong in the content model.",
+        "Layouts and interactions belong in the frontend."
+      ],
+      "note": "Use a glossary and a recipe as examples of the same small storage model producing different experiences."
+    }
+  },
+  {
+    "slug": "deck-structure",
+    "title": "A little structure goes a long way.",
+    "summary": "Purposeful metadata makes a collection navigable.",
+    "content": "## Speaker context\n\nExplain why a recipe needs quantities while a roadmap needs a status. Avoid adding fields that the interface does not use.\n\nThis presentation is original sample content, authored as a collection of Whiz posts.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-deck"],
+    "metadata": {
+      "starter": "deck",
+      "kind": "slide",
+      "order": 3,
+      "layout": "numbers",
+      "points": ["type", "order", "relationships"],
+      "note": "Explain why a recipe needs quantities while a roadmap needs a status. Avoid adding fields that the interface does not use."
+    }
+  },
+  {
+    "slug": "deck-quote",
+    "title": "The same words can become a different experience.",
+    "summary": "Design begins with what the reader needs to do.",
+    "content": "## Speaker context\n\nPause here. Invite the audience to name another reader experience that could use the same content.\n\nThis presentation is original sample content, authored as a collection of Whiz posts.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-deck"],
+    "metadata": {
+      "starter": "deck",
+      "kind": "slide",
+      "order": 4,
+      "layout": "quote",
+      "points": ["Read. Compare. Listen. Learn."],
+      "note": "Pause here. Invite the audience to name another reader experience that could use the same content."
+    }
+  },
+  {
+    "slug": "deck-finish",
+    "title": "Start with a useful collection.",
+    "summary": "Then build the smallest experience that makes it work.",
+    "content": "## Speaker context\n\nClose by encouraging one concrete experiment rather than a large platform rewrite.\n\nThis presentation is original sample content, authored as a collection of Whiz posts.",
+    "status": "published",
+    "post_type": "post",
+    "date": "2026-12-01T10:00:00Z",
+    "pinned": false,
+    "featured_image": "",
+    "tags": ["starter-deck"],
+    "metadata": {
+      "starter": "deck",
+      "kind": "slide",
+      "order": 5,
+      "layout": "closing",
+      "points": [
+        "Choose a content model.",
+        "Author a few original fixtures.",
+        "Render, test, and refine."
+      ],
+      "note": "Close by encouraging one concrete experiment rather than a large platform rewrite."
+    }
+  }
+]

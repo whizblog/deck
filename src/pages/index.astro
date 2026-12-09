@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getPosts, formatDate } from '../lib/content.js';
+import { withBase } from '../lib/paths.js';
+import { renderMarkdown } from '../../lib/markdown.mjs';
+const posts = await getPosts();
+const slides = posts.sort((a, b) => a.metadata.order - b.metadata.order);
+---
+
+<Layout>
+  <section class="deck-app" id="collection">
+    <div class="deck-toolbar">
+      <span>A PRESENTATION AUTHORED IN WHIZ</span>
+      <div>
+        <button type="button" id="deck-overview" aria-expanded="false">
+          Slide overview
+        </button>
+        <button type="button" id="deck-notes" aria-expanded="false">
+          Speaker notes
+        </button>
+      </div>
+    </div>
+    <nav
+      class="deck-overview"
+      id="slide-overview"
+      aria-label="Choose a slide"
+      hidden
+    >
+      {slides.map((p, i) => (
+        <button type="button" data-slide-jump={i}>
+          <span>Slide {i + 1}</span>
+          {p.title}
+        </button>
+      ))}
+    </nav>
+    <div class="slide-stage">
+      {slides.map((p, i) => (
+        <article
+          class={'slide slide-' + p.metadata.layout}
+          data-slide={i}
+          tabindex="0"
+          aria-label={'Slide ' + (i + 1) + ': ' + p.title}
+          id={'slide-' + (i + 1)}
+        >
+          <span class="slide-kicker">CONTENT / FORM / POSSIBILITY</span>
+          {i === 0 ? <h1>{p.title}</h1> : <h2>{p.title}</h2>}
+          <p class="slide-summary">{p.summary}</p>
+          <div class="slide-points">
+            {p.metadata.points.map((point, j) => (
+              <div>
+                <span>{p.metadata.layout === 'numbers' ? point : ''}</span>
+                {p.metadata.layout !== 'numbers' && <p>{point}</p>}
+              </div>
+            ))}
+          </div>
+          <a class="slide-link" href={withBase('/entry/' + p.slug + '/')}>
+            Slide source notes
+          </a>
+          <span class="slide-number">
+            Slide {i + 1} / {slides.length}
+          </span>
+        </article>
+      ))}
+    </div>
+    <div class="deck-navigation">
+      <button id="slide-prev" type="button">
+        Previous slide
+      </button>
+      <p id="slide-position" aria-live="polite">
+        Slide 1 of {slides.length}
+      </p>
+      <button id="slide-next" type="button">
+        Next slide
+      </button>
+    </div>
+    <aside class="speaker-notes" id="speaker-notes" hidden>
+      {slides.map((p, i) => (
+        <section data-note={i}>
+          <span class="eyebrow">NOTES FOR SLIDE {i + 1}</span>
+          <h3>{p.title}</h3>
+          <p>{p.metadata.note}</p>
+          <div class="prose" set:html={renderMarkdown(p.content)} />
+        </section>
+      ))}
+    </aside>
+    <p class="deck-key-hint">
+      Use Left / Right, Page Up / Page Down, Home / End while the slide is
+      focused. All controls work with a keyboard.
+    </p>
+  </section>
+</Layout>
