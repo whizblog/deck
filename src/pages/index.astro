@@ -10,8 +10,12 @@ const slides = posts.sort((a, b) => a.metadata.order - b.metadata.order);
 <Layout>
   <section class="deck-app" id="collection">
     <div class="deck-toolbar">
-      <span>A PRESENTATION AUTHORED IN WHIZ</span>
+      <span>Deck / Content shapes</span>
       <div>
+        <button id="deck-play" aria-pressed="false">
+          Auto advance
+        </button>
+        <button id="deck-print">Print slides</button>
         <button type="button" id="deck-overview" aria-expanded="false">
           Slide overview
         </button>
@@ -88,4 +92,9 @@ const slides = posts.sort((a, b) => a.metadata.order - b.metadata.order);
       focused. All controls work with a keyboard.
     </p>
   </section>
+  <script
+    is:inline
+    type="module"
+    src={withBase('/workspace.js?v=task2')}
+  ></script>
 </Layout>
